@@ -1,0 +1,23 @@
+# Retention / Re-engagement optimization config
+# For swim schools, martial arts academies, tutoring centers, etc.
+
+domain: retention
+target_file: target/retention_sequence.md
+rubric: rubrics/retention.md
+eval_mode: llm_judge
+max_iterations: 50
+
+constraints:
+  - "Keep each message under 200 words"
+  - "Maintain warm, encouraging tone throughout — never guilt-trip"
+  - "Include a clear call-to-action in every message"
+  - "Sequence must be 4 messages"
+  - "Messages should work for email or SMS (no heavy HTML formatting)"
+  - "Use [CHILD_NAME], [PARENT_NAME], [PROGRAM_TYPE], [BUSINESS_NAME] as personalization tokens"
+  - "Do not offer discounts or financial incentives (the business sets pricing separately)"
+
+seed_instructions: |
+  Create a 4-message re-engagement sequence for a swim school targeting
+  families whose children haven't attended in 30+ days. The sequence should
+  progress from a warm check-in to a gentle final nudge over approximately
+  2-3 weeks. Use personalization tokens for names and program details.
